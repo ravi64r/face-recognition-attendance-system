@@ -1,0 +1,9 @@
+streamlit>=1.30
+opencv-python
+numpy
+pandas
+matplotlib
+seaborn
+pillow
+tqdm
+face_recognition

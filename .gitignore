@@ -1,0 +1,7 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+# Private data: never upload real faces or attendance records
+data/
